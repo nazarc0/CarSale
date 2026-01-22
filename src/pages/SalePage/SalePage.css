@@ -1,0 +1,110 @@
+.sale-page-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+    color: #333;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: rgba(0, 123, 255, 0.8);
+    padding: 10px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    color: #fff;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.logo {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.site-title {
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.sale-content {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.sale-card {
+    display: flex;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    max-width: 900px;
+    width: 100%;
+    overflow: hidden;
+}
+
+.car-main-image {
+    flex: 1;
+    text-align: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+}
+
+.car-main-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+.sale-details {
+    flex: 2;
+    padding: 20px;
+}
+
+.sale-details h2 {
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #333;
+}
+
+.car-price {
+    font-size: 20px;
+    color: #e74c3c;
+    margin-bottom: 20px;
+}
+
+.car-info p,
+.seller-info p {
+    margin: 8px 0;
+}
+
+.action-buttons button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    margin-bottom: 10px;
+    color: #fff;
+}
+
+.favorite-button {
+    background-color: #f39c12;
+}
+
+.contact-button {
+    background-color: #007bff;
+}
+
+button:hover {
+    opacity: 0.9;
+}

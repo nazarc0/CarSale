@@ -1,0 +1,168 @@
+/* Загальні стилі для контейнера сторінки */
+.home-container {
+    font-family: Arial, sans-serif; /* Основний шрифт сторінки */
+    background-image: url("../../photo/back.jpg"); /* Фонова картинка */
+    background-size: cover; /* Розтягування фону на всю область */
+    background-position: center; /* Центрування фону */
+    background-repeat: no-repeat; /* Заборона повторення зображення */
+    min-height: 100vh; /* Мінімальна висота - весь екран */
+    display: flex; /* Встановлення flex-контейнера */
+    flex-direction: column; /* Розташування елементів по вертикалі */
+    align-items: center; /* Вирівнювання елементів по центру */
+    justify-content: flex-start; /* Вирівнювання елементів зверху */
+}
+
+/* Стилі для хедера сторінки */
+.header {
+    display: flex; /* Flex-контейнер */
+    justify-content: space-between; /* Розташування елементів по краях */
+    align-items: center; /* Вирівнювання по вертикалі */
+    background-color: rgba(0, 123, 255, 0.8); /* Напівпрозорий фон */
+    color: #fff; /* Білий текст */
+    padding: 10px 20px; /* Внутрішні відступи */
+    border-radius: 8px; /* Закруглені кути */
+    margin: 10px; /* Зовнішні відступи */
+    width: 95%; /* Ширина блоку */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Тінь для хедера */
+}
+
+/* Стилі для контейнера логотипу */
+.logo-container {
+    display: flex; /* Flex-контейнер */
+    align-items: center; /* Вирівнювання по вертикалі */
+    cursor: pointer; /* Зміна курсора при наведенні */
+}
+
+/* Стилі для логотипу */
+.logo {
+    margin-right: 10px; /* Відступ справа */
+    max-height: 50px; /* Максимальна висота логотипу */
+}
+
+/* Стилі для кнопок у хедері */
+.header-buttons .button {
+    background-color: #f9f9f9; /* Світлий фон */
+    color: #007bff; /* Синій текст */
+    border: none; /* Без рамки */
+    padding: 8px 12px; /* Внутрішні відступи */
+    margin-left: 10px; /* Відступ між кнопками */
+    border-radius: 5px; /* Закруглені кути */
+    cursor: pointer; /* Зміна курсора при наведенні */
+    width: 120px; /* Ширина кнопки */
+    text-align: center; /* Вирівнювання тексту по центру */
+    font-size: 14px; /* Розмір шрифту */
+    font-weight: bold; /* Жирний текст */
+    transition: background-color 0.3s, transform 0.3s; /* Анімація при наведенні */
+}
+
+/* Ефект при наведенні на кнопки */
+.header-buttons .button:hover {
+    background-color: #e9ecef; /* Зміна фону */
+}
+
+/* Секція пошуку */
+.search-section {
+    padding: 20px; /* Внутрішні відступи */
+    background-color: rgba(249, 249, 249, 0.9); /* Напівпрозорий фон */
+    border-radius: 8px; /* Закруглені кути */
+    margin: 20px auto; /* Центрування секції */
+    max-width: 900px; /* Максимальна ширина */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2); /* Тінь для секції */
+}
+
+/* Заголовок секції пошуку */
+.search-section h2 {
+    text-align: center; /* Центрування тексту */
+    margin-bottom: 20px; /* Відступ знизу */
+    color: #333; /* Темно-сірий текст */
+}
+
+/* Форма пошуку */
+.search-form {
+    display: flex; /* Flex-контейнер */
+    flex-wrap: wrap; /* Перенесення елементів на новий рядок */
+    gap: 15px; /* Відстань між елементами */
+    justify-content: space-between; /* Розподіл елементів по ширині */
+}
+
+/* Поля форми */
+.search-field {
+    flex: 1 1 calc(33% - 10px); /* Поле займає третину ширини */
+    display: flex; /* Flex-контейнер */
+    flex-direction: column; /* Вирівнювання елементів вертикально */
+}
+
+/* Лейбли для полів */
+.search-field label {
+    font-weight: bold; /* Жирний текст */
+    margin-bottom: 5px; /* Відступ знизу */
+    color: #555; /* Сірий текст */
+}
+
+/* Інпут і селекти форми */
+.search-field input,
+.search-field select {
+    padding: 10px; /* Внутрішні відступи */
+    border: 1px solid #ccc; /* Сіра рамка */
+    border-radius: 5px; /* Закруглені кути */
+}
+
+/* Кнопка пошуку */
+.search-button {
+    flex: 1 1 100%; /* Займає весь рядок */
+    display: flex; /* Flex-контейнер */
+    justify-content: center; /* Вирівнювання по центру */
+    margin-top: 10px; /* Відступ зверху */
+}
+
+.search-button button {
+    background-color: #e74c3c; /* Червоний фон */
+    color: #fff; /* Білий текст */
+    border: none; /* Без рамки */
+    padding: 10px 20px; /* Внутрішні відступи */
+    font-size: 16px; /* Розмір шрифту */
+    border-radius: 5px; /* Закруглені кути */
+    cursor: pointer; /* Зміна курсора при наведенні */
+}
+
+/* Ефект при наведенні на кнопку пошуку */
+.search-button button:hover {
+    background-color: #c0392b; /* Темно-червоний фон */
+}
+
+/* Секція оголошень */
+.ads-section {
+    margin: 20px; /* Відступи з усіх боків */
+}
+
+/* Контейнер для карток оголошень */
+.ads-container {
+    display: grid; /* Використовуємо CSS Grid */
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); /* Автоматичне підлаштування колонок */
+    gap: 20px; /* Відстань між картками */
+}
+
+/* Картка оголошення */
+.ad-card {
+    border: 1px solid #ddd; /* Світло-сіра рамка */
+    border-radius: 5px; /* Закруглені кути */
+    text-align: center; /* Центрування тексту */
+    padding: 10px; /* Внутрішні відступи */
+    background-color: #fff; /* Білий фон */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Тінь для картки */
+    transition: transform 0.3s, box-shadow 0.3s; /* Анімація при наведенні */
+}
+
+/* Ефект при наведенні на картку оголошення */
+.ad-card:hover {
+    transform: scale(1.05); /* Збільшення картки */
+    box-shadow: 0 6px 8px rgba(0, 0, 0, 0.2); /* Посилення тіні */
+}
+
+/* Зображення в картці оголошення */
+.ad-image {
+    width: 100%; /* Зображення займає всю ширину */
+    border-radius: 5px; /* Закруглені кути */
+    max-height: 150px; /* Максимальна висота */
+    object-fit: cover; /* Адаптація зображення під розмір блоку */
+}

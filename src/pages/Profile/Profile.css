@@ -1,0 +1,172 @@
+/* Контейнер профілю */
+.profile-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+/* Верхня панель */
+.header {
+    background-color: #007bff; /* Синій фон */
+    display: flex;
+    align-items: center;
+    padding: 10px 20px;
+    color: white;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.logo-container img {
+    width: 40px;
+    height: 40px;
+    margin-right: 10px;
+}
+
+.logo-container h1 {
+    font-size: 20px;
+    margin: 0;
+}
+
+/* Основний блок */
+.profile-body {
+    display: flex;
+    flex: 1;
+}
+
+/* Бічна панель */
+.profile-sidebar {
+    width: 20%;
+    background-color: #343a40;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 20px;
+}
+
+.profile-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.profile-photo img {
+    width: 120px; /* Фіксована ширина зображення */
+    height: 120px; /* Фіксована висота зображення */
+    object-fit: cover; /* Обрізає та масштабує зображення */
+    border-radius: 50%; /* Робить зображення круглим */
+    border: 3px solid white; /* Білий контур */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Тінь для стилю */
+}
+
+.profile-header h3 {
+    margin-top: 10px;
+    font-size: 18px;
+    color: white;
+}
+
+.profile-header p {
+    margin: 5px 0 0;
+    font-size: 14px;
+    color: #ddd;
+}
+
+.profile-menu {
+    list-style: none;
+    padding: 0;
+    width: 100%;
+}
+
+.profile-menu li {
+    padding: 15px 10px;
+    font-size: 16px;
+    cursor: pointer;
+    text-align: center;
+    color: white;
+    border-top: 1px solid #495057;
+    border-bottom: 1px solid #495057;
+    transition: background-color 0.3s;
+}
+
+.profile-menu li.active,
+.profile-menu li:hover {
+    background-color: #495057;
+}
+
+.profile-menu .logout {
+    color: #ff6b6b;
+    font-weight: bold;
+}
+
+/* Основний контент */
+.profile-content {
+    flex-grow: 1;
+    padding: 20px;
+    background-color: #f8f9fa;
+    overflow-y: auto;
+}
+
+.content-title {
+    font-size: 24px;
+    margin-bottom: 20px;
+    color: #343a40;
+}
+
+.tab-content {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #495057;
+}
+
+/* Стилі для списку автомобілів */
+.car-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.car-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* Вирівнює характеристики та зображення */
+    background-color: #ffffff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    padding: 15px;
+    margin-bottom: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.car-details {
+    flex: 1;
+    margin-right: 15px;
+}
+
+.car-details h4 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #343a40;
+}
+
+.car-details p {
+    margin: 5px 0;
+    color: #495057;
+    font-size: 14px;
+}
+
+/* Стилі для зображення автомобіля */
+.car-image-container {
+    flex-shrink: 0; /* Забороняє зменшення розміру контейнера */
+}
+
+.car-image {
+    width: 150px; /* Зменшена ширина */
+    height: 100px; /* Зменшена висота */
+    object-fit: cover; /* Масштабування без спотворень */
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
